@@ -2,6 +2,8 @@ Welcome to the WildChat wiki!
 
 The only thing this is here for is to document the cmd line options for launching WildChat on linux at the moment. 
 
+Command: wild-chat.sh
+
 Available Options
 
     * --no-debug

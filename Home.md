@@ -5,7 +5,9 @@ The only thing this is here for is to document the cmd line options for launchin
 Available Options
 
     * --no-debug
-        This option specifices the program to run without outputting debug information to the screen
+        This option specifices the program to run 
+        without outputting debug information to the screen
 
     * --channel=$STREAMER
-        This option specifies to the program to join the specified streamers channel on launch.
+        This option specifies to the program to 
+        join the specified streamers channel on launch.

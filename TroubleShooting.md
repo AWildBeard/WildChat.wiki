@@ -8,6 +8,9 @@
 * App doesn't start on Windows or MacOS.
     * Submit a new [issue](https://github.com/AWildBeard/WildChat/issues/new).
 
+* I can't install wild-chat on Arch Linux using pacaur!
+    * This is a know issue, and has been determined to not be the fault of wild-chat. The recommended tool to use on Arch Linux for installing this program is yaourt. This includes updating wild-chat.
+
 ### Getting debug information:
 
 * From your terminal on a Linux machine use the command 
